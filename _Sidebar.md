@@ -1,4 +1,4 @@
-# My menu
+# Table of Content
 * [Home][home]
 * [Intro][intro]
 * [Background][background]
