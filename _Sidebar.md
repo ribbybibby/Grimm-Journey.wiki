@@ -14,5 +14,5 @@
 [gameplay]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [art]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [audio]: https://github.com/ribbybibby/Grimm-Journey/wiki
-[description]: https://github.com/ribbybibby/Grimm-Journey/Description
+[description]: https://github.com/ribbybibby/Grimm-Journey/wiki/Description
 [keyfeatures]: https://github.com/ribbybibby/Grimm-Journey/wiki
