@@ -6,6 +6,8 @@
 * [Intro][intro]
 * [Background][background]
 * [Description][description]
+* [Characters][chars]
+* [Enemies][enemies]
 * [Key Features][keyfeatures]
 * [Art Style][artstyle]
 * [Audio][audio]
@@ -21,3 +23,5 @@
 [conceptart]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [legal]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [audio]: https://github.com/ribbybibby/Grimm-Journey/wiki
+[chars]: https://github.com/ribbybibby/Grimm-Journey/wiki
+[enemies]: https://github.com/ribbybibby/Grimm-Journey/wiki
