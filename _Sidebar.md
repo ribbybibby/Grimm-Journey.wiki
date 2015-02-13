@@ -27,6 +27,6 @@
 [conceptart]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [legal]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [audio]: https://github.com/ribbybibby/Grimm-Journey/wiki
-[chars]: https://github.com/ribbybibby/Grimm-Journey/wiki
+[chars]: https://github.com/ribbybibby/Grimm-Journey/wiki/Characters
 [enemies]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [levelelements]: https://github.com/ribbybibby/Grimm-Journey/wiki
