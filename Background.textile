@@ -1,4 +1,4 @@
-Grimm Journey started its life as a Ludum Dare 31 entry. With interesting game mechanics an intereting art style the game placed in the top 16% to 36% of all entries ranking with the following score:
+Grimm Journey started its life as a Ludum Dare 31 entry. With fun game mechanics an intereting art style the game placed in the top 16% to 36% of all entries ranking with the following score:
 
 Out of 2,640 entries
 * 400 Graphics(Jam)       3.48
