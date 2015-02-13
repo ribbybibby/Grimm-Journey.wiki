@@ -9,14 +9,14 @@
 * [Characters][chars]
 * [Enemies][enemies]
 * [Level Elements][levelelements]
+* [Key Features][keyfeatures]
 
 ***
 
-* [Key Features][keyfeatures]
 * [Art Style][artstyle]
 * [Audio][audio]
 * [Concept Art][conceptart]
-* [Legal][legal]
+* [Legal Stuffs][legal]
 
 [home]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [intro]: https://github.com/ribbybibby/Grimm-Journey/wiki/Intro
