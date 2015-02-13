@@ -13,13 +13,13 @@ After the 72 hour game jam the team of four kept on working away at it.
 
 It has since grown into something much bigger, better and more awesome. Added features include but are not limited to:
 
-Improved AI
-Better collision detection
-Added enemies
-Refined art assets
-Narration
-Improved character movement
-Partial pad support
-And much much more! :D
+*Improved AI
+*Better collision detection
+*Added enemies
+*Refined art assets
+*Narration
+*Improved character movement
+*Partial pad support
+*And much much more! :D
 
 We are hoping to continue in this way. By reworking and polishing the more rough-around-the-edges mechanics we currently have.
