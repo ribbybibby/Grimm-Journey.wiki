@@ -9,10 +9,10 @@
 * [Characters][chars]
 * [Enemies][enemies]
 * [Level Elements][levelelements]
-* [Key Features][keyfeatures]
 
 ***
 
+* [Key Features][keyfeatures]
 * [Art Style][artstyle]
 * [Audio][audio]
 * [Concept Art][conceptart]
