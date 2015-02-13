@@ -10,6 +10,7 @@
 * [Genre][genre]
 * [Platform][platform]
 * [ConceptArt][conceptart]
+* [Legal][legal]
 
 [home]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [intro]: https://github.com/ribbybibby/Grimm-Journey/wiki/Intro
@@ -22,3 +23,4 @@
 [genre]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [platform]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [conceptart]: https://github.com/ribbybibby/Grimm-Journey/wiki
+[legal]: https://github.com/ribbybibby/Grimm-Journey/wiki
