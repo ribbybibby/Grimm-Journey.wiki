@@ -7,7 +7,7 @@
 * [Background][background]
 * [Description][description]
 * [KeyFeatures][keyfeatures]
-* [Artstyle][artstyle]
+* [Art Style][artstyle]
 * [Platform][platform]
 * [ConceptArt][conceptart]
 * [Legal][legal]
