@@ -1,5 +1,8 @@
-Overview
+*Overview*
+Grimm Journey is a local co-op multiplayer platformer designed to be played by two people.
 
-GamePlay
-Art
-Audio
+One player takes the role of the Big bad Wolf while the other plays as Little Red Riding Hood. Together they must overcome different levels as they try to make their way to the beanstalk and climb it. They also need to beat various enemies who may get in their way while they do so.
+
+*GamePlay*
+*Art*
+*Audio*
