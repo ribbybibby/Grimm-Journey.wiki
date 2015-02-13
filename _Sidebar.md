@@ -8,6 +8,7 @@
 * [Description][description]
 * [Characters][chars]
 * [Enemies][enemies]
+* [Level Elements][levelelements]
 * [Key Features][keyfeatures]
 * [Art Style][artstyle]
 * [Audio][audio]
@@ -25,3 +26,4 @@
 [audio]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [chars]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [enemies]: https://github.com/ribbybibby/Grimm-Journey/wiki
+[levelelements]: https://github.com/ribbybibby/Grimm-Journey/wiki
