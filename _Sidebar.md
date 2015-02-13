@@ -6,10 +6,10 @@
 * [Intro][intro]
 * [Background][background]
 * [Description][description]
-* [KeyFeatures][keyfeatures]
+* [Key Features][keyfeatures]
 * [Art Style][artstyle]
 * [Platform][platform]
-* [ConceptArt][conceptart]
+* [Concept Art][conceptart]
 * [Legal][legal]
 
 [home]: https://github.com/ribbybibby/Grimm-Journey/wiki
