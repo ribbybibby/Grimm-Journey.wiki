@@ -20,5 +20,5 @@
 [description]: https://github.com/ribbybibby/Grimm-Journey/wiki/Description
 [keyfeatures]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [genre]: https://github.com/ribbybibby/Grimm-Journey/wiki
-[Platform][platform]: https://github.com/ribbybibby/Grimm-Journey/wiki
-[ConceptArt][conceptart]: https://github.com/ribbybibby/Grimm-Journey/wiki
+[platform]: https://github.com/ribbybibby/Grimm-Journey/wiki
+[conceptart]: https://github.com/ribbybibby/Grimm-Journey/wiki
