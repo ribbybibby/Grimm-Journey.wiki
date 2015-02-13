@@ -3,9 +3,9 @@
 ***
 
 #####* [Home][home]
-#####* [Intro][intro]
-#####* [Background][background]
-#####* [Description][description]
+* [Intro][intro]
+* [Background][background]
+* [Description][description]
 + [GamePlay][gameplay]
 + [Art][art]
 + [Audio][audio]
