@@ -1,1 +1,1 @@
-Welcome to the Grimm-Journey wiki!
+Welcome to the Grimm Journey wiki!
