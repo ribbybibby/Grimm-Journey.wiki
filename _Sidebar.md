@@ -9,7 +9,6 @@
 * [Key Features][keyfeatures]
 * [Art Style][artstyle]
 * [Audio][audio]
-* [Platform][platform]
 * [Concept Art][conceptart]
 * [Legal][legal]
 
@@ -19,7 +18,6 @@
 [description]: https://github.com/ribbybibby/Grimm-Journey/wiki/Description
 [keyfeatures]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [artstyle]: https://github.com/ribbybibby/Grimm-Journey/wiki
-[platform]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [conceptart]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [legal]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [audio]: https://github.com/ribbybibby/Grimm-Journey/wiki
