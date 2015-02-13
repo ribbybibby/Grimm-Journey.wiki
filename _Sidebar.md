@@ -2,13 +2,13 @@
 
 ***
 
-####* [Home][home]
-####* [Intro][intro]
-####* [Background][background]
-####* [Description][description]
-* [GamePlay][gameplay]
-* [Art][art]
-* [Audio][audio]
+#####* [Home][home]
+#####* [Intro][intro]
+#####* [Background][background]
+#####* [Description][description]
++ [GamePlay][gameplay]
++ [Art][art]
++ [Audio][audio]
 
 [home]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [intro]: https://github.com/ribbybibby/Grimm-Journey/wiki/Intro
