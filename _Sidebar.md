@@ -6,9 +6,7 @@
 * [Intro][intro]
 * [Background][background]
 * [Description][description]
-+ [GamePlay][gameplay]
-+ [Art][art]
-+ [Audio][audio]
+* [KeyFeatures][keyfeatures]
 
 [home]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [intro]: https://github.com/ribbybibby/Grimm-Journey/wiki/Intro
@@ -17,3 +15,4 @@
 [art]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [audio]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [description]: https://github.com/ribbybibby/Grimm-Journey/wiki
+[keyfeatures]: https://github.com/ribbybibby/Grimm-Journey/wiki
