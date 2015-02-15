@@ -8,6 +8,7 @@
 * [Description][description]
 * [Characters][chars]
 * [Enemies][enemies]
+* [Bosses][bosses]
 * [Level Elements][levelelements]
 
 ***
@@ -28,5 +29,6 @@
 [legal]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [audio]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [chars]: https://github.com/ribbybibby/Grimm-Journey/wiki/Characters
-[enemies]: https://github.com/ribbybibby/Grimm-Journey/wiki
+[enemies]: https://github.com/ribbybibby/Grimm-Journey/wiki/Enemies
+[bosses]: https://github.com/ribbybibby/Grimm-Journey/wiki/Bosses
 [levelelements]: https://github.com/ribbybibby/Grimm-Journey/wiki
