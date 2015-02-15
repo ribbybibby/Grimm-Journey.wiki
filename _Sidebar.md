@@ -31,4 +31,4 @@
 [chars]: https://github.com/ribbybibby/Grimm-Journey/wiki/Characters
 [enemies]: https://github.com/ribbybibby/Grimm-Journey/wiki/Enemies
 [bosses]: https://github.com/ribbybibby/Grimm-Journey/wiki/Bosses
-[levelelements]: https://github.com/ribbybibby/Grimm-Journey/LevelElements
+[levelelements]: https://github.com/ribbybibby/Grimm-Journey/wiki/LevelElements
