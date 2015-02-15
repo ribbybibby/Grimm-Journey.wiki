@@ -5,7 +5,7 @@ Enemy One – **Woodcutter**
 Woodcutter is a strapping Alpha Male, with a large axe. He has a plaid shirt of transparency and opaque patterning, thick braces holding up his manly trousers, and a big bushy beard. His eyes glow red. His axe is prominent and never out of his hands. He stands one and a half times wider than LRRH, and one and a half times taller.  
 *Play Rules:*  
 •	Can move left/right across whole screen.  
-•	Will charge BBW, but will only attack LRRH if within 30 px of each other.  
+•	Will pause when facing BBW and then charge, but will only attack LRRH if within 30 px of each other.  
 •	Speed = 5 (average)  
 •	Enemy HP = 5  
 *Can attack by:*  
