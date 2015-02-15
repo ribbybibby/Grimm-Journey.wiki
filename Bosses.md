@@ -1,5 +1,5 @@
 Boss One - **Frog Prince**  
-*Art:  *
+*Art:*  
 A large, bulbous frog which faces players in profile. It wears a crown and has a big, clearly visible, glowing eye. Frog Prince stands at twice the height of BBW. Every hit causes its crown to slip. When all its health is depleted, the crown falls off. Ideally looks as though it is a hand shadow puppet cast from hand movements.  
 *Play Rules:*  
 •	Moves left/right.  
