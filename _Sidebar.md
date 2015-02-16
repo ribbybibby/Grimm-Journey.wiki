@@ -9,7 +9,7 @@
 * [Characters][chars]
 * [Enemies][enemies]
 * [Bosses][bosses]
-* [Level-Elements][levelelements]
+* [Level Elements][levelelements]
 
 ***
 
