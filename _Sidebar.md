@@ -19,6 +19,10 @@
 * [Concept Art][conceptart]
 * [Legal Stuffs][legal]
 
+***
+
+* [Rob B Worklog][robbwork]
+
 [home]: https://github.com/ribbybibby/Grimm-Journey/wiki
 [intro]: https://github.com/ribbybibby/Grimm-Journey/wiki/Intro
 [background]: https://github.com/ribbybibby/Grimm-Journey/wiki/Background
@@ -32,3 +36,4 @@
 [enemies]: https://github.com/ribbybibby/Grimm-Journey/wiki/Enemies
 [bosses]: https://github.com/ribbybibby/Grimm-Journey/wiki/Bosses
 [levelelements]: https://github.com/ribbybibby/Grimm-Journey/wiki/LevelElements
+[robbwork]: https://github.com/ribbybibby/Grimm-Journey/wiki/Rob-B-Worklog
