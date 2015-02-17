@@ -34,7 +34,7 @@ Her black cats have curling tails, sharply raised hackles and bared teeth. They 
 •	HP Damage = 1  
 •	Reach = Full screen width.  
 
-Enemy Three – **Troll**  
+Enemy Three – **Troll (to be agreed).  
 *Art:*  
 A big bodied, tiny headed monster with pin-prick transparent eyes and a pot belly. Sloping shoulders, thick arms and legs, T stands twice the height and width of BBW.  
 *Play Rules:*  
@@ -48,7 +48,7 @@ Skull Crusher – T smashes his fist down on a player. Can reach one and a half 
 •	HP Damage = 5  
 •	Reach = 5  
   
-Enemy Four – **Spirit**  
+Enemy Four – **Spirit** (to be agreed)  
 *Art:*  
 A curling wisp of a figure with eyes, it stands half the size of LRRH.  
 *Play Rules:*  
@@ -64,7 +64,7 @@ A curling wisp of a figure with eyes, it stands half the size of LRRH.
 •	HP Damage = 5  
 •	Reach = 0 (itself only)  
   
-Enemy Five – **Piper**  
+Enemy Five – **Piper** (to be agreed)  
 *Art:*  
 A spindly, shifty character who wears pointy shoes that curl up and the ends and a floppy hat. He holds a large flute to his lips, and stands the same height as LRRH.  
 *Play Rules:*  
@@ -81,7 +81,7 @@ Projectiles have own movement patterns:
 •	Direction = Will follow BBW and LRRH indiscriminately. Can move left/right and up/down platforms. If further than 1 1/2 screens away, rats will stop following.  
 •	Speed = 5 (average)  
   
-Enemy Six – **Raven**  
+Enemy Six – **Raven** (to be agreed)  
 *Art:*  
 A sharp, sleek and very black bird which perpetually flies through the air. It spans half the size of LRRH.  
 *Play Rules:*  
@@ -95,7 +95,7 @@ Swoop and peck – Raven swoops down to collide with a player and pecks five tim
 •	HP Damage = 2 per peck.  
 •	Reach = 3 (homes in on players, but doesn’t move very far during attack).  
   
-Enemy Seven – **Golden Goose**  
+Enemy Seven – **Golden Goose** (to be agreed)  
 *Art:*  
 A glowing goose with a menacing look, it stands half the height of LHHR and struts around with an air of self-importance. It gives of blood-red wisps that make it look poisonous and something no player wants to touch!
 *Play Rules:*  
