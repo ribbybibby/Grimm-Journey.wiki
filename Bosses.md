@@ -1,6 +1,6 @@
 Some boss ideas. Think we should restrict bosses to one per world, rather than per level. Ideally, want all boss fights to have elements that both BBW and LRRH can get involved in to overcome the boss, and to foster co-op gameplay.  
   
-Boss One - **Frog Prince**  
+Boss One - **Frog Prince** (to be agreed)  
 *Art:*  
 A large, bulbous frog which faces players in profile. It wears a crown and has a big, clearly visible, glowing eye. Frog Prince stands at twice the height of BBW. Every hit causes its crown to slip. When all its health is depleted, the crown falls off. Ideally looks as though it is a hand shadow puppet cast from hand movements.  
 *Play Rules:*  
@@ -19,7 +19,7 @@ A large, bulbous frog which faces players in profile. It wears a crown and has a
 •	HP Damage = 15  
 •	Reach = Its whole underbelly.  
   
-Boss Two – **Vain Ghost Queen**  
+Boss Two – **Vain Ghost Queen** (to be agreed)  
 *Art:*  
 A tall, angularly beautiful woman with long flowing hair and a floor-length dress obscuring her feet from view. She stands one head shorter than BBW. Ideally looks as though it is a hand shadow puppet cast from hand movements (lol – good luck! If this is a dumb idea in practise, that's fine - just say).  
 Her mirror and portals do not follow the hand shadow puppet rule; the mirror appears oval and made of ornate wrought iron, the portal paths are swirling beams of light.  
