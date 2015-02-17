@@ -17,7 +17,7 @@ Swirling opaque blackness, with menacing tendrils and gloopy mist.
 •	Darkness creeps up from the bottom of the screen.  
 •	If darkness touches a player, it is instant death.  
 •	Tendrils creep towards clusters of enemies/players – the longer they stay on one place, and the more concentrated the numbers, the faster the darkness creeps towards them.  
-•	If RRRH and BBW are on different platforms for longer than 15 seconds, the darkness starts to creep aggressively towards LRRH, regardless of where she is.  
+•	If RRRH and BBW are more than a screen apart for longer than 15 seconds, the darkness starts to creep aggressively towards LRRH, regardless of where she is.  
 o	This is the only situation where the darkness can creep from the sides of the screen.  
   
 **Platform Switches**
