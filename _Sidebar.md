@@ -38,3 +38,4 @@
 [bosses]: https://github.com/ribbybibby/Grimm-Journey/wiki/Bosses
 [levelelements]: https://github.com/ribbybibby/Grimm-Journey/wiki/Level-Elements
 [robbwork]: https://github.com/ribbybibby/Grimm-Journey/wiki/Rob-B-Worklog
+[narrativecutscenes]: https://github.com/ribbybibby/Grimm-Journey/wiki/Narrative-and-Cutscenes
