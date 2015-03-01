@@ -10,6 +10,7 @@
 * [Enemies][enemies]
 * [Bosses][bosses]
 * [Level Elements][levelelements]
+* [Narrative and Cutscenes][narrativecutscenes]
 
 ***
 
