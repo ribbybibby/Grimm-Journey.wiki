@@ -12,21 +12,36 @@ See https://github.com/ribbybibby/Grimm-Journey/issues/43
 Location: Introducing Boss One.  
 Assets: Existing in-game.  
 Plot:  
+BBW and LRRH eye each other early as they pass through woods into a swampy glade.  
+LRRH gingerly puts her foot on the ground and the ground wobbles.  
+Suddenly, Frog Prince bursts out of the swamp, and LRRH struggles to keep her footing. LRRH's basket hits him in the eye, the eye flashes and he groans before turning his attention to LRRH and BBW.  
+BBW glares at LRRH, who is sheepish.  
+  
   
 **Cutscene Three**  
 Location: Between World One and World Two.  
 Assets: Existing in-game.  
 Plot:  
+BBW and LRRH run over frog prince's upturned belly and reach the end of the woods.  
+They see a castle at the end of the wide road they are on.  
+  
   
 **Cutscene Four**
 Location: Introducing Boss Two.  
 Assets: Existing in-game.  
 Plot:  
+BBW and LRRH enter a castle chamber with a beanstalk vine hanging over the inside of the window. They move towards the window, when a mirror appears.  
+Evil Queen steps through the mirror and sneaks up on them.  
+BBW attacks, but she is only stunned. She swiftly disappears through another mirror.  
+  
   
 **Cutscene Five**
 Location: Between World Two and World Three.  
 Assets: Existing in-game.  
 Plot:  
+BBW and LRRH push Evil Queen's body out of the way, jump onto the beanstalk vine and climb out of the window.  
+BBW and LRRH stand on the beanstalk vine, and look up with dismay at the towering beanstalk piercing the clouds.  
+  
   
 **Cutscene Six**
 Location: Introducing Boss Three.  
@@ -132,9 +147,9 @@ Rhyme:
 When one character touches it, they turn into the other.”  
     
 **Player Action** - First encountering a Troll:  
-V/A Status - Written and recorded  
+V/A Status - To be written  
 Rhyme:  
   
 **Player Action** - First encountering a Mirror:  
-V/A Status - Written and recorded  
+V/A Status - To be written  
 Rhyme:  
