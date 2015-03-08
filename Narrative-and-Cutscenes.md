@@ -57,10 +57,24 @@ Plot:
 # Narration Rhymes  
   
 **Cutscene One:**  
-V/A Status - Not started  
+V/A Status - Written, not recorded.  
 Rhyme:  
+Little Red Riding Hood skipped through the breeze,  
+to Grandmother's house, far off in the trees.  
+Although Red is sure footed, and full of nous,  
+The Big Bad Wolf was still able to pounce.  
+But wait, what's this? He's been caught unawares!  
+For Red's laden basket carried magical wares.  
+Filled with fear, the Wolf lunges to bite,  
+Only to find he's lost his appetite.  
+The Wolf can't attack, and Red Riding Hood beams,  
+But look to the forest; all is not what it seems.  
+Darkness is coming to claim denizens all,  
+While Red can escape, the Wolf shall surely fall.  
+But with Red Riding Hood's help, the Wolf leaps to the skies,  
+And he must protect Red, lest they both face their demise.  
   
-    
+     
 **Cutscene Two:**  
 V/A Status - Not started  
 Rhyme:  
