@@ -34,13 +34,13 @@ Her black cats have curling tails, sharply raised hackles and bared teeth. They 
 •	HP Damage = 1  
 •	Reach = Full screen width.  
 
-Enemy Three – **Troll (to be agreed).  
+Enemy Three – **Troll** (to be agreed).  
 *Art:*  
 A big bodied, tiny headed monster with pin-prick transparent eyes and a pot belly. Sloping shoulders, thick arms and legs, T stands twice the height and width of BBW.  
 *Play Rules:*  
 •	Blocks entry points to proceed to next platform up.  
 •	Stationary, but can move to avoid attacks only if the entry point remains blocked.  
-•	Can be hurt by Cackling Witch’s projectiles.  
+•	Can be hurt by Cackling Witch’s projectiles OR can only be hurt by attacking his head.  
 •	Speed = 1 (slow)  
 •	Enemy HP = 10  
 *Can attack by:*  
