@@ -112,6 +112,29 @@ NB – this will require some thought as to how best to communicate this informa
 •	Cut-scene where Goose attaches itself to one enemy, who runs into another and passes it on.  
 •	Have enemies avoid player when Goose attached? This runs the risk of making players think the Goose is a good thing (though it could be used to benefit players).  
   
+Enemy Eight– **Huntsman**  
+*Art:*  
+Similar to the Woodcutter, he is a strapping Alpha male who wears a wide-rimmed hat and a quiver slung over his shoulder, and is clean shaven. He shoots a crossbow that fires arrows as projectile weapons*; these are one sixth the size of LRRH. HM stands one and a half times the height and one and a half times the width of LRRH. 
+*Play Rules:*  
+•	Can move left/right across whole screen.  
+•	Can jump half as high as LRRH.  
+•	Can jump up as far as one platform and down as far as one platform, but only if HM can reach platform.  
+•	Will avoid LRRH, and aims at BBW no matter where BBW is.  
+•	Has to stand still and load his crossbow before firing, so remains stationary for three seconds before releasing a projectile.  
+•	Will fire projectile in direction he is facing.  
+•	Speed = 10 (fast)  
+•	Enemy HP = 3  
+*Can attack by:*  
+**Arrows** – HM shoots arrows from his crossbow.  
+•	Projectile Spawn Rate = Triggered every three seconds.  
+•	Probability = 8/10 chance projectile thrown on trigger.  
+•	Projectile HP = 150 (can be destroyed eventually, but best to avoid)  
+•	Direction = Arc through the air until they hit a platform or character - enemy or player. Upon colliding with anything, they are destroyed.  
+•	Size = One sixth of the size of LRRH. Can be avoided.  
+•	HP Damage = 3  
+•	Reach = 1/4 screen width/height; affected by physics, so the higher the HM aims, the closer the arrow will fall.  
+  
 **More Potential Enemies** (TBC - still thinking about what best to do with these maybes)  
 •	Nine-Tailed Fox  
 •	Horned Owl  
+•	Huntsman (fires crossbow at any angle, aims at BBW, projectiles hurt enemies)
