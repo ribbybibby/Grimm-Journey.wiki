@@ -112,7 +112,7 @@ NB – this will require some thought as to how best to communicate this informa
 •	Cut-scene where Goose attaches itself to one enemy, who runs into another and passes it on.  
 •	Have enemies avoid player when Goose attached? This runs the risk of making players think the Goose is a good thing (though it could be used to benefit players).  
   
-Enemy Eight– **Huntsman**  
+Enemy Eight– **Huntsman** (to be agreed)  
 *Art:*  
 Similar to the Woodcutter, he is a strapping Alpha male who wears a wide-rimmed hat and a quiver slung over his shoulder, and is clean shaven. He shoots a crossbow that fires arrows as projectile weapons*; these are one sixth the size of LRRH. HM stands one and a half times the height and one and a half times the width of LRRH. 
 *Play Rules:*  
