@@ -1,0 +1,1 @@
+A description of the camera's functionality, implementation and usage will go here. Intended primarily for Rob B and Rob J.
