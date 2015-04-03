@@ -22,6 +22,9 @@
 
 ***
 
+* [Camera][camera] 
+
+***
 * [Rob B Worklog][robbwork]
 
 [home]: https://github.com/ribbybibby/Grimm-Journey/wiki
@@ -39,3 +42,4 @@
 [levelelements]: https://github.com/ribbybibby/Grimm-Journey/wiki/Level-Elements
 [robbwork]: https://github.com/ribbybibby/Grimm-Journey/wiki/Rob-B-Worklog
 [narrativecutscenes]: https://github.com/ribbybibby/Grimm-Journey/wiki/Narrative-and-Cutscenes
+[camera]: https://github.com/ribbybibby/Grimm-Journey/wiki
