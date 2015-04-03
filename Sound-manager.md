@@ -1,0 +1,1 @@
+A detailed description of how the sound manager works will go here.
