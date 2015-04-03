@@ -14,11 +14,13 @@ Both cameras have three objects attached to them:
 - Music Manager (plays BGM)
 
 #### The Game Camera
+##### Scripts
 The movement of the level camera is controlled by two scripts:
 - CameraMove.cs (main movement controller)
 - CameraPanUp.cs (pans the camera up on reaching the Victory point)
 
-**CameraMove.cs** has five different methods, which are toggled between using the Camera Mode public variable (accepts an int between 1 and 5).
+##### CameraMove
+CameraMove.cs has five different methods, which are toggled between using the Camera Mode public variable (accepts an int between 1 and 5).
 
 **1:** 
 Moves up and down depending on whether the characters are outside of a central tolerance area
@@ -35,4 +37,13 @@ Readjusts to the centre of the screen when the characters are in the top quarter
 **5 (currently preferred camera):**
 Readjusts so that both characters are in the bottom quarter of the screen when they reach the top quarter
 
+##### CameraPanUp
+When the level loads, this script will pan the camera up from beneath the level until it aligns with the background, at which point CameraMove.cs takes over.
+
+When the victory point is triggered, CameraMove.cs cedes back to CameraPanUp with moves the camera upwards and loads into the next level.
+
+##### Level Background
+Both camera scripts lock the background to the camera's view, so that it scrolls along with the camera. 
+
+**IMPORTANT: you must manually add the background for the scene to CameraMove.cs for this to work. CameraPanUp finds the BG through CameraMove.cs.**
  
