@@ -2,18 +2,20 @@
 
 ***
 
-#####* [Home][home]
+##### About
+* [Home][home]
 * [Intro][intro]
 * [Background][background]
 * [Description][description]
+
+***
+
+##### Design/features
 * [Characters][chars]
 * [Enemies][enemies]
 * [Bosses][bosses]
 * [Level Elements][levelelements]
 * [Narrative and Cutscenes][narrativecutscenes]
-
-***
-
 * [Key Features][keyfeatures]
 * [Art Style][artstyle]
 * [Audio][audio]
@@ -22,9 +24,12 @@
 
 ***
 
+##### Development/implementation 
 * [Camera][camera] 
 
 ***
+
+##### Blogs/Worklogs
 * [Rob B Worklog][robbwork]
 
 [home]: https://github.com/ribbybibby/Grimm-Journey/wiki
@@ -42,4 +47,4 @@
 [levelelements]: https://github.com/ribbybibby/Grimm-Journey/wiki/Level-Elements
 [robbwork]: https://github.com/ribbybibby/Grimm-Journey/wiki/Rob-B-Worklog
 [narrativecutscenes]: https://github.com/ribbybibby/Grimm-Journey/wiki/Narrative-and-Cutscenes
-[camera]: https://github.com/ribbybibby/Grimm-Journey/wiki
+[camera]: https://github.com/ribbybibby/Grimm-Journey/wiki/Camera
