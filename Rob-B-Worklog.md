@@ -1,13 +1,12 @@
 I'm going to use this page to track what I'm working on, what I plan to work on and my progress so far. This is for my own reference - so I never run out of things to do or forget what I should be looking at - but also for the benefit of others.
 
 #### In progress:
-- Add camera movement to the main camera prefab
+- Change the shader on all of the prefabs to 'Unlit Transparent'
 
 ____
 
 #### To do:
 - Code in placeholder functionality for the swirling darkness
-- Change the shader on all of the prefabs to 'Unlit Transparent'
 - Read through Laura's ideas, look at implementing them in-game
 - Look at adding Wiki documentation for scripts and code features that might require some explanation
 - Review scripts: refactor, comment and clean up
@@ -16,4 +15,5 @@ ____
 ____
 
 #### Done:
+- ~~Add camera movement to the main camera prefab~~
 - ~~Make sure all Pickup prefabs have the right BBW object attached~~
