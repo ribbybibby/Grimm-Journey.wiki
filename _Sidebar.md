@@ -26,6 +26,7 @@
 
 ##### Development/implementation 
 * [Camera][camera] 
+* [Sound manager] [soundmanager]
 
 ***
 
@@ -48,3 +49,4 @@
 [robbwork]: https://github.com/ribbybibby/Grimm-Journey/wiki/Rob-B-Worklog
 [narrativecutscenes]: https://github.com/ribbybibby/Grimm-Journey/wiki/Narrative-and-Cutscenes
 [camera]: https://github.com/ribbybibby/Grimm-Journey/wiki/Camera
+[soundmanager]: https://github.com/ribbybibby/Grimm-Journey/wiki/Sound-manager
