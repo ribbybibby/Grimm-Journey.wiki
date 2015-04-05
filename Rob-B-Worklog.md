@@ -1,7 +1,6 @@
 I'm going to use this page to track what I'm working on, what I plan to work on and my progress so far. This is for my own reference - so I never run out of things to do or forget what I should be looking at - but also for the benefit of others.
 
 #### In progress:
-- Implement platform switches
 - Read through Laura's ideas, look at implementing them in-game (ongoing)
 - Look at adding Wiki documentation for scripts and code features that might require some explanation (ongoing)
 
@@ -14,6 +13,7 @@ ____
 ____
 
 #### Done:
+- ~~Implement platform switches~~
 - ~~Code in placeholder functionality for the swirling darkness~~
 - ~~Change the shader on all of the prefabs to 'Unlit Transparent'~~
 - ~~Add camera movement to the main camera prefab~~
