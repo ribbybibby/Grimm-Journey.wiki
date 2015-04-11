@@ -169,9 +169,13 @@ Rhyme:
 When one character touches it, they turn into the other.”  
     
 **Player Action** - First encountering a Troll:  
-V/A Status - To be written  
+V/A Status - Written, not recorded.  
 Rhyme:  
+Trolls are tough and hard to kill,  
+Look for a weak point and break their will.  
   
 **Player Action** - First encountering a Mirror:  
-V/A Status - To be written  
+V/A Status - Written, not recorded.  
 Rhyme:  
+Magical barriers bar our heroes’ way,  
+Unless Little Red Riding Hood enters the fray.  
