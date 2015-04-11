@@ -76,25 +76,33 @@ And he must protect Red, lest they both face their demise.
   
      
 **Cutscene Two:**  
-V/A Status - Not started  
+V/A Status - Written, not recorded.  
 Rhyme:  
+Escaping the woods, as was their intention,  
+Our duo attract some unwanted attention.  
   
-        
+  
 **Cutscene Three:**  
-V/A Status - Not started  
+V/A Status - Written, not recorded.  
 Rhyme:  
+The Frog Prince defeated, the pair journey on,  
+To that curious castle on the horizon.  
   
-     
+  
 **Cutscene Four:**  
-V/A Status - Not started  
+V/A Status - Written, not recorded.  
 Rhyme:  
+At the top of the tower, a beanstalk is found,  
+But a figure approaches with barely a sound.  
   
-      
+  
 **Cutscene Five:**  
-V/A Status - Not started  
+V/A Status - Written, not recorded.  
 Rhyme:  
+Eluding the Queen [PAUSE AND COUGH for pushing body], the end is in sight,  
+If they don’t count the beanstalk and its terrific height.  
   
-      
+  
 **Cutscene Six:**  
 V/A Status - Not started  
 Rhyme:  
