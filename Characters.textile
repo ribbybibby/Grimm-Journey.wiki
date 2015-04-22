@@ -2,7 +2,7 @@ Main Protagonists:
 
 **Big Black Wolf**
 This is the character that player one will start off as. He is a huge black wolf that walks on his hind legs. He is the only player character who can attack. The trade off is he cannot jump unless Little Red Riding Hood (see below) is with him. This makes him a fighter, but the least mobile playable character.
-*Play Rules:*  
+Play Rules:  
 •	Can move left/right.  
 •	Can only jump when in collision with LRRH.  
 •	Speed = 5 (average).  
@@ -25,7 +25,7 @@ BBW's attacks are as follows:
 This is the character that player two will start off as. She is the most mobile character, able to jump great heights. The trade off is she is unable to attack and has a smaller health pool than the Big Black Wolf (see above). She is also able to allow the BBW to jump, if she is within touching distance of him (in collision). 
 
 Without LRRH's help the BBW is doomed to be consumed by the darkness and without him she won't be able to survive long enough to escape.
-*Play Rules:*  
+Play Rules:  
 •	Can move left/right.  
 •	Can jump independently.  
 •	Speed = 10 (fast).  
