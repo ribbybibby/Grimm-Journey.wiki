@@ -42,8 +42,23 @@ Can attack by:
 •	HP Damage = 20  
 •	Reach = Any space between the mirrors and their trajectory.  
   
-Boss Three – **Giant**  
-NB – Still thinking about this; everything I’ve come up with is too dull. Considering series of moving platforms on beanstalk that LRRH triggers for BBW to reach Giant’s weak point. Also considering a final boss after the Giant, which is the human form of the Frog Prince.  
-Art:  
-Play Rules:  
+Boss Three – **Jack**  
+*Art:*  
+A short, wiry figure with sticking-up hair. He stands the same height as LRRH, and wields an oversized axe that is half his height. Again, ideally looks as though it is a hand shadow puppet cast from hand movements, if possible.  
+*Play Rules:*  
+•	Can move left and right.  
+•	Can jump a maximum of his own height.  
+•	When chasing LRRH, Jack will always return to the base of the beanstalk before the Beanstalk Leaves drop back down to protect the base of the beanstalk, regardless of whether the Axe Rampage duration has expired.  
+•	When Jack returns to the base of the beanstalk, he will boot out BBW or LRRH so they are never trapped at the base of the beanstalk with him when the Beanstalk Leaves drop.  
+•	Enemy speed = 15 (very fast)  
+•	Enemy HP = 75 (15 bite attacks on eye, 75 huff attacks on eye, 25 claw attack on eye; any combination thereof to reach 75HP)  
 Can attack by:  
+**Beanstalk Axe** - Attacks the beanstalk with his axe, striking it once every five seconds.
+•	If the beanstalk is struck a total of 60 times by Jack, it will be felled (60 non-consecutive times; if Jack is left uninterrupted, the beanstalk will be felled in five minutes).  
+**Axe Rampage** - Every 5 HP lost will cause Jack to chase LRRH for 20 seconds, striking her with his axe once every five seconds when within reach.  
+•	HP Damage = 10  
+•	Reach = Half of Jack's body length.  
+Is defended by:  
+**Beanstalk Leaves** - Two giant platform leaves that block access to the beanstalk and Jack.  
+•	Can be temporarily lifted by running past the Harp.  
+•	Are lifted for 25 seconds only.
