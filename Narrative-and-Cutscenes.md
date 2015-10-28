@@ -57,7 +57,7 @@ Plot:
 # Narration Rhymes  
   
 **Cutscene One:**  
-V/A Status - Written, recorded (not edited).  
+V/A Status - Written and recorded.  
 Rhyme:  
 Little Red Riding Hood skipped through the breeze,  
 to Grandmother's house, far off in the trees.  
@@ -76,28 +76,28 @@ And he must protect Red, lest they both face their demise.
   
      
 **Cutscene Two:**  
-V/A Status - Written, recorded (not edited).  
+V/A Status - Written and recorded.  
 Rhyme:  
 Escaping the woods, as was their intention,  
 Our duo attract some unwanted attention.  
   
   
 **Cutscene Three:**  
-V/A Status - Written, recorded (not edited).  
+V/A Status - Written and recorded.  
 Rhyme:  
 The Frog Prince defeated, the pair journey on,  
 To that curious castle on the horizon.  
   
   
 **Cutscene Four:**  
-V/A Status - Written, recorded (not edited).  
+V/A Status - Written and recorded.  
 Rhyme:  
 At the top of the tower, a beanstalk is found,  
 But a figure approaches with barely a sound.  
   
   
 **Cutscene Five:**  
-V/A Status - Written, recorded (not edited).  
+V/A Status - Written and recorded.  
 Rhyme:  
 Eluding the Queen [PAUSE AND COUGH for pushing body], the end is in sight,  
 If they don’t count the beanstalk and its terrific height.  
@@ -161,7 +161,7 @@ Rhyme:
 “Why they are bound, no-one can say,  
 But escaping together is the only way.”  
 **NB** - *this needs changing, given the pre-title cutscene!*
-Now: V/A status - Written and recorded (not yet edited)  
+Now: V/A status - Written and recorded  
 “Red Riding Hood bound the wolf to stay,  
 Now escaping together is the only way.”  
   
@@ -172,13 +172,13 @@ Rhyme:
 When one character touches it, they turn into the other.”  
     
 **Player Action** - First encountering a Troll:  
-V/A Status - Written, recorded (not edited).  
+V/A Status - Written and recorded.  
 Rhyme:  
 Trolls are tough and hard to kill,  
 Look for a weak point and break their will.  
   
 **Player Action** - First encountering a Mirror:  
-V/A Status - Written, recorded (not edited).  
+V/A Status - Written and recorded.  
 Rhyme:  
 Magical barriers bar our heroes’ way,  
 Unless Little Red Riding Hood enters the fray.  
