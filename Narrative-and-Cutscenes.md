@@ -47,11 +47,20 @@ BBW and LRRH stand on the beanstalk vine, and look up with dismay at the towerin
 Location: Introducing Boss Three.  
 Assets: Existing in-game.  
 Plot:  
+BBW and LRRH reach a clearing on the beanstalk on a flat, stable looking part of the beanstalk... only for Jack to appear beneath them wielding his axe and giggling.
   
 **Cutscene Seven**  
-Location: Game end.  
+Location: Game end (no rules ending/ BBW and LRRH equal points).  
 Assets: Cutscene specific.  
 Plot:  
+As Jack pants in defeat, LRRH looks into the distance; zoom down to see the darkness rising up through the leaves.  
+She looks at Jack's axe, then at BBW's bracelet, noticing the same symbol on both.  
+She tussles with Jack for the axe, takes it from him and uses it to smash the bracelet. Both items crumble to dust.  
+Zoom down to receding darkness, which vanishes completely. The sun peeks out from behind the clouds.  
+BBW eyes LRRH ravenously; she starts looking for hiding places.  
+He leaps to attack, but jumps past LRRH and devours Jack instead.  
+As he eats, LRRH backs away.
+
   
   
 # Narration Rhymes  
@@ -106,13 +115,29 @@ If they don’t count the beanstalk and its terrific height.
 **Cutscene Six:**  
 V/A Status - Not started  
 Rhyme:  
+Trapped in the clouds after their desperate struggle,  
+They saw Jack and his axe had caused all of this trouble!  
   
-      
+  
 **Cutscene Seven:**  
 V/A Status - Not started  
 Rhyme:  
+Jack is defeated, but Red Riding Hood spies,  
+The darkness making its way through the skies.  
+With fear in her eyes, she takes the axe in a grapple,  
+And smashes the head 'gainst the Big Bad Wolf's shackle.  
+As the magical artefacts crumble to dust,  
+So the darkness retreats along with the dusk.  
+Though order is restored, and there is peace in the land,  
+The Big Bad Wolf is now free to make his own stand.  
+He eyes Little Red Riding Hood with hunger in his eyes,  
+Has he learnt nothing? She saved him from certain demise!  
+But Red can breathe a sign of relief,  
+As he breaks his fast on that sneaky young thief.  
+For the Wolf and Little Red, it's the best they can be,  
+And so ends our story and this Grimm Journey.  
+    
   
-      
 **Title Narration:**  
 V/A Status - Written and recorded  
 Rhyme:  
